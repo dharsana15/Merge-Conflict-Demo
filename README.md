@@ -1,3 +1,2 @@
 # Merge-Conflict-Demo
-Description:This Project is developed using Python.
-Developer:Charlie
+Description:This Project is developed using Python.Developer:Bob
